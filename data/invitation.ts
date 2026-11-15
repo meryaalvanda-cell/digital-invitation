@@ -12,7 +12,7 @@ export const invitationData: InvitationData = {
   event: {
     akad: {
       name: "Akad Nikah",
-      date: "2026-12-6",
+      date: "2026-12-06",
       day: "Minggu",
       time: "09.00 WITA",
       venue: "Masjid Agung Baiturrahim",
@@ -69,7 +69,7 @@ export const invitationData: InvitationData = {
       year: "2026",
       title: "Pernikahan",
       description:
-        "Minggu, 6 Desember 2026. Hari yang paling dinantikan. Kami mengundang Anda menjadi saksi momen bahagia ini.",
+        "Minggu, 06 Desember 2026. Hari yang paling dinantikan. Kami mengundang Anda menjadi saksi momen bahagia ini.",
     },
   ],
   gallery: [

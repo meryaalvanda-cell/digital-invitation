@@ -20,9 +20,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Pernikahan Habib & Linda — 6 Desember 2026",
+  title: "Pernikahan Habib & Linda — 06 Desember 2026",
   description:
-    "Dengan penuh kebahagiaan, kami mengundang Anda untuk menyaksikan dan memberikan doa restu atas pernikahan Habib Shibghatallah & Linda Nur'ain pada Minggu, 6 Desember 2026 di Grand Ballroom Nusantara, Gorontalo.",
+    "Dengan penuh kebahagiaan, kami mengundang Anda untuk menyaksikan dan memberikan doa restu atas pernikahan Habib Shibghatallah & Linda Nur'ain pada Minggu, 06 Desember 2026 di Grand Ballroom Nusantara, Gorontalo.",
   keywords: [
     "pernikahan",
     "wedding",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    title: "Pernikahan Habib & Linda — 6 Desember 2026",
+    title: "Pernikahan Habib & Linda — 06 Desember 2026",
     description:
       "Kami mengundang Anda untuk menyaksikan dan memberikan doa restu atas pernikahan kami. Minggu, 6 Desember 2026, Masjid Agung Baiturrahim, Gorontalo.",
     siteName: "Undangan Pernikahan Habib & Linda",
@@ -69,9 +69,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pernikahan Habib & Linda — 6 Desember 2026",
+    title: "Pernikahan Habib & Linda — 06 Desember 2026",
     description:
-      "Kami mengundang Anda untuk menyaksikan momen bahagia kami. Minggu, 6 Desember 2026, Gorontalo.",
+      "Kami mengundang Anda untuk menyaksikan momen bahagia kami. Minggu, 06 Desember 2026, Gorontalo.",
     images: [`${SITE_URL}/images/og-image.png`],
   },
 };
