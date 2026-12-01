@@ -50,7 +50,7 @@ export const invitationData: InvitationData = {
       year: "2020",
       title: "Mengenal Lebih Dekat",
       description:
-        " lagi-lagi tugas kampus mempertemukan kita kembali dalam satu team Kuliah Kerja Nyata (KKN), namun lagi-lagi tanpa ekspektasi tanpa rasa bahkan sediki percakapan dalam 40 hari bersama dalam satu team KKN.",
+        " lagi-lagi tugas kampus mempertemukan kita kembali dalam satu team Kuliah Kerja Nyata (KKN), namun lagi-lagi tanpa ekspektasi tanpa rasa bahkan sedikit percakapan dalam 40 hari bersama dalam satu team KKN.",
     },
     {
       year: "2021",
@@ -62,7 +62,7 @@ export const invitationData: InvitationData = {
       year: "2025",
       title: "Lamaran",
       description:
-        "Habib memutuskan untuk bertemu linda di gorontalo pada desember 2025, saling memantabkan hati bertemu dengan papa meminta izin untuk menikahi linda tahun depan (2026).",
+        "Habib memutuskan untuk bertemu linda di gorontalo pada desember 2025, saling memantapkan hati bertemu dengan papa meminta izin untuk menikahi linda tahun depan (2026).",
     },
     {
       year: "2026",
