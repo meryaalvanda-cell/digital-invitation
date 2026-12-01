@@ -151,12 +151,12 @@ export function GiftSection() {
   const qrisDataList: QrisData[] = [
     {
       imageSrc: "/images/qris1.jpeg", // Path QRIS pertama (misal: pengantin pria)
-      accountHolder: "Habib Shibghatallah",
+      accountHolder: "Habib",
     },
-    {
-      imageSrc: "/images/qris1.jpeg", // Path QRIS kedua (misal: pengantin wanita)
-      accountHolder: "Linda Nur'ain",
-    }
+    // {
+    //   imageSrc: "/images/qris1.jpeg", // Path QRIS kedua (misal: pengantin wanita)
+    //   accountHolder: "Linda Nur'ain",
+    // }
   ];
 
   // Data 2 Rekening Bank

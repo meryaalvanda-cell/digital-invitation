@@ -70,7 +70,7 @@ export default function WeddingPage() {
             >
               <GallerySection />
             </Suspense>
-            {/* <StorySection /> */}
+            <StorySection />
             <GiftSection />
             <RsvpSection />
             <Suspense
