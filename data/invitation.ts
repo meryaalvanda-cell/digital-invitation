@@ -42,7 +42,7 @@ export const invitationData: InvitationData = {
   },
   story: [
     {
-      year: "2019",
+      year: "2020",
       title: "Pertemuan Pertama",
             description:"tidak ada yang benar-benar kami rencanakan dari awal. Semua berjalan begitu saja - berawal dari pertemuan sederhana oleh tugas kampus, tanpa ekspektasi, tanpa mengenal nama, tanpa percakapan bahkan pandangan tak saling bertemu, hanya mendengar suara dari kejauhan.",
     },
@@ -53,13 +53,13 @@ export const invitationData: InvitationData = {
         " lagi-lagi tugas kampus mempertemukan kita kembali dalam satu team Kuliah Kerja Nyata (KKN), namun lagi-lagi tanpa ekspektasi tanpa rasa bahkan sediki percakapan dalam 40 hari bersama dalam satu team KKN.",
     },
     {
-      year: "2022",
+      year: "2021",
       title: "Menjalin Hubungan",
       description:
         "setelah KKN selesai kami tiba pada masa kuliah sambil kerja yang mana fase ini membawa kami pada komunikasi yang lebih intens, pertemuan yang lebih hangat.Hari demi hari, tanpa kami sadari, kebersamaan ini menjadi sesuatu yang selalu kami tunggu. tawa-tawa ringan berubah menjadi rasa yang lebih dalam. namun, perjalanan kami bukan tanpa ujian. ada jarak yang sangat jauh memisahkan kita, ada ego yang harus di redam dan ada masa dimana semuanya terasa tidak pasti. kami pernah berada di titik lelah, mempertanyakan apakah semuanya patut untuk dipertahankan.",
     },
     {
-      year: "2024",
+      year: "2025",
       title: "Lamaran",
       description:
         "Habib memutuskan untuk bertemu linda di gorontalo pada desember 2025, saling memantabkan hati bertemu dengan papa meminta izin untuk menikahi linda tahun depan (2026).",

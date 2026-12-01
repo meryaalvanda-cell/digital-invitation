@@ -222,7 +222,7 @@ export function RsvpSection() {
                         <button
                           type="button"
                           onClick={() =>
-                            setGuestCount((v) => Math.min(5, v + 1))
+                            setGuestCount((v) => Math.min(2, v + 1))
                           }
                           className="flex h-10 w-10 items-center justify-center rounded-xl border border-[color:var(--border-color)] text-[color:var(--text-primary)] hover:border-[#D4AF37]/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
                           aria-label="Tambah jumlah tamu"
@@ -230,7 +230,7 @@ export function RsvpSection() {
                           +
                         </button>
                         <span className="text-xs text-[color:var(--text-muted)]">
-                          (maks. 5 orang)
+                          (maks. 2 orang)
                         </span>
                       </div>
                       {errors.guestCount && (
@@ -242,7 +242,7 @@ export function RsvpSection() {
                   )}
 
                   <Textarea
-                    label="Pesan atau Doa (opsional)"
+                    label="Pesan atau Doa"
                     placeholder="Tuliskan pesan atau doa Anda untuk kedua mempelai..."
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
