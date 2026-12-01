@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     locale: "id_ID",
     images: [
       {
-        url: `${SITE_URL}/images/og-image.png`,
+        url: `${SITE_URL}/images/og-image.jpg`,
         width: 1200,
         height: 630,
         alt: "Pernikahan Habib Shibghatallah & Linda Nur'ain Yusuf",
