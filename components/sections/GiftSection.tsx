@@ -149,10 +149,10 @@ function QrisCard({ qris }: { qris: QrisData }) {
 export function GiftSection() {
   // Data 2 QRIS
   const qrisDataList: QrisData[] = [
-    {
-      imageSrc: "/images/qris1.jpeg", // Path QRIS pertama (misal: pengantin pria)
-      accountHolder: "Habib",
-    },
+    // {
+    //   imageSrc: "/images/qris1.jpeg", // Path QRIS pertama (misal: pengantin pria)
+    //   accountHolder: "Habib",
+    // },
     // {
     //   imageSrc: "/images/qris1.jpeg", // Path QRIS kedua (misal: pengantin wanita)
     //   accountHolder: "Linda Nur'ain",
@@ -192,7 +192,7 @@ export function GiftSection() {
             <p className="font-sans text-sm text-[color:var(--text-secondary)] max-w-sm text-balance leading-relaxed">
               Kehadiran dan doa Anda adalah hadiah terindah bagi kami. Namun
               jika Anda ingin memberikan tanda kasih, kami menerima dengan penuh
-              rasa syukur melalui pilihan di bawah ini.
+              rasa syukur.
             </p>
           </div>
         </Reveal>
@@ -209,7 +209,7 @@ export function GiftSection() {
           <Reveal delay={0.35} direction="up">
             <div className="flex items-center gap-4 py-2">
               <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent"></div>
-              <span className="font-sans text-xs text-[#D4AF37]/60 uppercase tracking-widest text-center">Atau Transfer</span>
+              {/* <span className="font-sans text-xs text-[#D4AF37]/60 uppercase tracking-widest text-center">Atau Transfer</span> */}
               <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent"></div>
             </div>
           </Reveal>
