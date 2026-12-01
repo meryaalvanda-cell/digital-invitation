@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   icons: {
-    icon: "/icon.png",
+    icon: "/images/og-image.jpg",
   },
   robots: {
     index: true,
